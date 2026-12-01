@@ -4,6 +4,9 @@ Type a sentence and the app predicts Positive or Negative, with a model score.
 
 Part of the **30 Days, 30 Tiny AI Tools** challenge with Fortune Cloud Technologies.
 
+## Demo
+[Watch the demo video](./Day%201%20Demo.mp4)
+
 ## What it does
 - Takes a sentence as input
 - Returns a sentiment label and a score
